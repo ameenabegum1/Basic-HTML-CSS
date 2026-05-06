@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #f0f0f0;
+    line-height: 1.6; 
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.navbar{    
+    display: flex;
+    
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(90deg, rgb(246, 131, 223), rgb(231, 188, 227));
+    padding: 15px 40px;
+    font-size: 20px;
+    width:100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+
+    
+}
+.navlinks{
+    display: flex;
+
+    list-style: none;
+    gap: 20px;
+}
+.navlinks a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+.navlinks a:hover{
+    color: rgb(114, 4, 92);
+}
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 80vh;
+    background-color: white;
+}
+.hero h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.hero p{
+        font-size: 20px;
+        margin-bottom: 30px;
+    }
+.hero button{
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: rgb(246, 131, 223);
+    color: black;
+    border: none;
+    cursor: pointer;
+    border-radius: 15px ;
+}
+.hero button:hover{
+    background-color: rgb(246, 131, 223);
+    color:black;
+    transform: scale(1.1);
+}
+.menubutton{
+   
+    color: #290124;
+    display: none;
+    
+    font-size: 25px;
+    cursor: pointer;
+    justify-content: space-between;
+}
+/* responsive design    */
+@media (max-width: 768px){
+    .menubutton{
+        display: block;         
+
+    } ;
+    .navlinks{
+        display: none;
+        flex-direction: column;
+        gap: 10px;
+        position:absolute;
+        top: 60px;
+        right: 40px;
+        background-color: rgb(246, 131, 223);
+        padding: 10px;
+        width: 200px;
+        
+        border-radius: 5px;
+    } 
+    .navlinks.active{
+        display: flex;
+
+    }
+
+} 
+

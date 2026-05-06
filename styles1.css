@@ -1,0 +1,178 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+body{
+    background-color: #f0f0f0;
+    line-height: 1.6; 
+}
+/* header    */
+.navbar{    
+    display: flex;
+    width: 100%;
+   
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(246, 131, 223);
+    padding: 15px 40px;
+    font-size: 20px;
+    position: static;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+
+}
+
+.logo{
+    font-size: 25px;
+    font-weight: bold;
+    width: 50px;
+    height: 50px;
+    margin-right: 20px;
+}   
+.nav{
+    display: flex;
+    gap: 20px;
+}
+.nav a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+.nav a:hover{
+    color: rgb(246, 131, 223);
+}
+/* hero section */
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 400px;
+    background-color: white;
+}
+.navlinks{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.navlinks a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+.navlinks a:hover{
+    color: rgb(246, 131, 223);
+}
+.hero h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.hero {
+    font-size: 20px;
+    margin-bottom: 20px;
+    background:url(https://positivebloom.com/wp-content/uploads/2025/03/31-Common-Mistakes-To-Avoid-When-Growing-Pink-Lilies-And-How-To-Fix-Them-1.jpg);
+    height: 80vh;
+}
+.hero button{
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: rgb(246, 131, 223);
+    color: black;
+    border: none;
+    cursor: pointer;
+    border-radius: 15px ;
+}
+.hero button:hover{
+    background-color: rgb(246, 131, 223);
+    color:black;
+}
+/* services section */
+.services{
+    background-color: #f0f0f0;
+    padding: 50px 0;
+    justify-content: space-evenly;
+}
+.service-list{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.service-item{
+    text-align: center;
+    padding: 20px;
+    margin: 10px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.service-item i{
+    font-size: 40px;
+    color: rgb(246, 131, 223);
+    margin-bottom: 10px;
+}
+.service-item h3{
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.service-item p{
+    font-size: 16px;
+    color: #666;
+}
+/* about section */
+.about{
+    background-color: white;
+    padding: 50px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}   
+.about img{
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+
+}
+.about-content{
+    max-width: 500px;
+}
+.about-content h2{
+    font-size: 30px;
+    margin-bottom: 20px;
+}   
+.about-content p{
+    font-size: 18px;
+    color: #666;
+}
+/* footer    */
+.footer{    
+    background-color: rgb(246, 131, 223);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}   .footer p{
+    font-size: 16px;
+}   
+.logo{
+    font-size: 25px;
+    font-weight: bold;
+    width: 50px;
+    height: 50px;       
+    margin-right: 20px;
+}   
+.social-icons{
+    display: flex;
+    gap: 15px;
+} 
+.social-icons a{
+    color: rgb(15, 12, 12);
+    font-size: 20px;
+    text-decoration: none;
+}
+.social-icons a:hover{
+    color: rgb(246, 131, 223);
+}
+    
+
